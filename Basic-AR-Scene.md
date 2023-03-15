@@ -12,8 +12,9 @@ Objective: <br>
 bagian ini berisi basic AR Scene yang akan digunakan dalam pengembangan. Perlu diketahui, Unity sudah menerapkan URP (Universal Render Pipleine) sehingga dapat dengan mudah digunakan ketika kita ingin mengembangkan aplikasi berbasis AR.<br>
 Kita akan membuat SimpleAR yang akan menampilkan obyek sederhana pada scene. AR Session dan AR Session Origin dari ARFoundation akan digunakan untuk mentracking obyej dan plane. Kemudian dengan menggunakan kita akan meletaan obyek 3D dengan bantuan script input system action controller.  
 
-1. Buka Unity Hub, Pilih versi Unity yang diakan digunakan (prefer untuk memilih versi LTS)
-2. Buat Project baru dan kemudian pilih ARCore dari template. Lakukan kustomisasi nama project dan lokasi penyimpanan project. Pilih create dan tunggu hingga Window Unity terbuka. 
-3. Pada bagian Hierarchy, pastikan terdapat komponen AR berupa AR Session dan AR Session Origin serta AR Camera.
-![Scene Heirarchy](https://photos.app.goo.gl/ndZsXMEhSd5wudQC9)
+1. Buka Unity Hub, Pilih versi Unity yang diakan digunakan (prefer untuk memilih versi LTS). <br>
+2. Buat Project baru dan kemudian pilih ARCore dari template. Lakukan kustomisasi nama project dan lokasi penyimpanan project. Pilih create dan tunggu hingga Window Unity terbuka. <br>
+![AR Core New Project](https://www.flickr.com/photos/197891323@N03/52748931909/in/dateposted-public/)
+3. Pada bagian Hierarchy, pastikan terdapat komponen AR berupa AR Session dan AR Session Origin serta AR Camera. <br>
+![Scene Heirarchy](https://live.staticflickr.com/65535/52748924894_288132277c_m.jpg)
 4.
