@@ -22,6 +22,7 @@ Kita akan membuat SimpleAR yang akan menampilkan obyek sederhana pada scene. AR 
 AR Session bertanggung jawab untuk mengaktifkan dan menonaktifkan fitur augmented reality pada platform target. Ketika memilih objek AR Session pada scene Hierarchy, pada Inspector Windows akan mucul tampilan sebagai berikut. <br>
 ![](https://live.staticflickr.com/65535/52748172177_4b71d3b6a7_o.jpg)
 <br>
-* **Attemp Update** : akan menginstall software yang AR pada device target, jika menggunakan android akan menginstall  Google Play Services for AR (https://play.google.com/store/apps/details?id=com.google.ar.core) jika belum.
-* **Tracking Mode** : secara default akan diset **Position and Rotation**. Tracking physical world 3D space menggunakan semua posisi dan rotasi sumbu XYZ. Mengacu pada **6DOF** - [six degree of freedom tracking](https://en.wikipedia.org/wiki/Six_degrees_of_freedom)
+* **Attemp Update** = akan menginstall software yang AR pada device target, jika menggunakan android akan menginstall  Google Play Services for AR (https://play.google.com/store/apps/details?id=com.google.ar.core) jika belum. <br>
+* **Tracking Mode** = secara default akan diset **Position and Rotation**. Tracking physical world 3D space menggunakan semua posisi dan rotasi sumbu XYZ. Mengacu pada **6DOF** - [six degree of freedom tracking](https://en.wikipedia.org/wiki/Six_degrees_of_freedom). <br>
+* **AR Input Manager** = komponen yang mengatur **XR Input Subsystem** untuk tracking pose device pada ruang fisik 3D. 
 
