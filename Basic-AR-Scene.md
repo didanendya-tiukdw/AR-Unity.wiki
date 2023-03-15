@@ -14,4 +14,4 @@ Kita akan membuat SimpleAR yang akan menampilkan obyek sederhana pada scene. AR 
 
 1. Buka Unity Hub, Pilih versi Unity yang diakan digunakan (prefer untuk memilih versi LTS)
 2. Buat Project baru dan kemudian pilih ARCore dari template. Lakukan kustomisasi nama project dan lokasi penyimpanan project. Pilih create dan tunggu hingga Window Unity terbuka. 
-3. 
+3. Pada bagian Hierarchy, pastikan terdapat komponen AR berupa AR Session dan AR Session Origin serta AR Camera
