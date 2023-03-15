@@ -11,3 +11,6 @@ Objective: <br>
 ### Basic AR Scene
 bagian ini berisi basic AR Scene yang akan digunakan dalam pengembangan. Perlu diketahui, Unity sudah menerapkan URP (Universal Render Pipleine) sehingga dapat dengan mudah digunakan ketika kita ingin mengembangkan aplikasi berbasis AR.<br>
 Kita akan membuat SimpleAR yang akan menampilkan obyek sederhana pada scene. AR Session dan AR Session Origin dari ARFoundation akan digunakan untuk mentracking obyej dan plane. Kemudian dengan menggunakan kita akan meletaan obyek 3D dengan bantuan script input system action controller.  
+
+1. Buat Project baru dan kemudian pilih ARCore dari template. Lakukan kustomisasi nama project dan lokasi penyimpanan project. Pilih create. 
+2. 
