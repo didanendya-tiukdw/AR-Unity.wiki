@@ -10,3 +10,6 @@ Objective: <br>
 • Using AR raycast to place an object on a plane <br>
 • Instantiating a GameObject <br>
 • Creating and editing prefabs <br>
+
+### Basic AR Scene
+bagian ini berisi basic AR Scene yang akan digunakan dalam pengembangan. Perlu diketahui, Unity sudah menerapkan URP (Universal Render Pipleine) sehingga dapat dengan mudah digunakan ketika kita ingin mengembangkan aplikasi berbasis AR
